@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ruchita-nagar.github.io/</loc>
+    <image:image><image:loc>https://ruchita-nagar.github.io/assets/img/profile-img.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ruchita-nagar.github.io/photos.html</loc>
+    <image:image><image:loc>https://ruchita-nagar.github.io/assets/img/profile-img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruchita-nagar.github.io/assets/img/profile-img3.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://ruchita-nagar.github.io/assets/img/ruchita-nagar-mountains.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruchita-nagar.github.io/assets/img/ruchita-nagar-temple.jpg</image:loc></image:image>
+  </url>
+</urlset>
